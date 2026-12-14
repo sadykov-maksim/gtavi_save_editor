@@ -1,0 +1,4 @@
+Codec: https://github.com/alfizari/GTA-6-Save-decrypt
+Commit: ea3b8f4b83cd50c49c253016258994c5e912d7a9
+Unmodified gta6_save_tool.py is loaded from vendor/gta6-save-decrypt.
+Companion-header format reference: https://github.com/Noamb15/gta6-ps5-to-victory/blob/main/src/victory.rs
